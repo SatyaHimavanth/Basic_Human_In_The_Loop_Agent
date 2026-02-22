@@ -1,0 +1,18 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.129.2",
+    "langchain>=1.2.10",
+    "langchain-core>=1.2.14",
+    "langchain-openai>=1.1.10",
+    "langgraph>=1.0.9",
+    "passlib[bcrypt]>=1.7.4",
+    "pyjwt>=2.11.0",
+    "python-dotenv>=1.2.1",
+    "sqlalchemy>=2.0.46",
+    "uvicorn>=0.41.0",
+]
